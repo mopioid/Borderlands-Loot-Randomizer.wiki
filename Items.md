@@ -1,5 +1,5 @@
 
-### Purple Pistol
+### Purple Pistols
 
 | **Item** | **Required Content** |
 | - | - |
@@ -12,7 +12,7 @@
 | Jakobs Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 | Hyperion Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 
-### Unique Pistol
+### Unique Pistols
 
 | **Item** | **Required Content** |
 | - | - |
@@ -34,7 +34,7 @@
 | Rex | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 | Grog Nozzle | <kbd>Dragon Keep</kbd> |
 
-### Legendary Pistol
+### Legendary Pistols
 
 | **Item** | **Required Content** |
 | - | - |
@@ -48,7 +48,7 @@
 | Logan&#x27;s Gun | <kbd>Base Game</kbd> |
 | Hector&#x27;s Paradise | <kbd>Fight For Sanctuary</kbd> |
 
-### Purple Assault Rifle
+### Purple Assault Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -57,7 +57,7 @@
 | Jakobs Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 | Torgue Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 
-### Unique Assault Rifle
+### Unique Assault Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -72,7 +72,7 @@
 | Damned Cowboy | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 | CHOPPER | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 
-### Legendary Assault Rifle
+### Legendary Assault Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -84,7 +84,7 @@
 | Ogre | <kbd>Dragon Keep</kbd> |
 | M2828 Thumpson | <kbd>Fight For Sanctuary</kbd> |
 
-### Purple Shotgun
+### Purple Shotguns
 
 | **Item** | **Required Content** |
 | - | - |
@@ -94,7 +94,7 @@
 | Jakobs Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 | Hyperion Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 
-### Unique Shotgun
+### Unique Shotguns
 
 | **Item** | **Required Content** |
 | - | - |
@@ -115,7 +115,7 @@
 | Twister | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 | SWORDSPLOSION!!! | <kbd>Dragon Keep</kbd> |
 
-### Legendary Shotgun
+### Legendary Shotguns
 
 | **Item** | **Required Content** |
 | - | - |
@@ -126,7 +126,7 @@
 | Conference Call | <kbd>Base Game</kbd> |
 | Overcompensator | <kbd>Fight For Sanctuary</kbd> |
 
-### Purple SMG
+### Purple SMGs
 
 | **Item** | **Required Content** |
 | - | - |
@@ -136,7 +136,7 @@
 | Maliwan SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 | Hyperion SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 
-### Unique SMG
+### Unique SMGs
 
 | **Item** | **Required Content** |
 | - | - |
@@ -152,7 +152,7 @@
 | Crit | <kbd>Dragon Keep</kbd> |
 | Orc | <kbd>Dragon Keep</kbd> |
 
-### Legendary SMG
+### Legendary SMGs
 
 | **Item** | **Required Content** |
 | - | - |
@@ -162,7 +162,7 @@
 | Hellfire | <kbd>Base Game</kbd> |
 | Slagga | <kbd>Base Game</kbd> |
 
-### Purple Sniper Rifle
+### Purple Sniper Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -172,7 +172,7 @@
 | Jakobs Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 | Hyperion Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
 
-### Unique Sniper Rifle
+### Unique Sniper Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -186,7 +186,7 @@
 | Cobra | <kbd>Campaign Of Carnage</kbd> |
 | Elephant Gun | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 
-### Legendary Sniper Rifle
+### Legendary Sniper Rifles
 
 | **Item** | **Required Content** |
 | - | - |
@@ -198,7 +198,7 @@
 | Longbow | <kbd>Base Game</kbd> |
 | Amigo Sincero | <kbd>Fight For Sanctuary</kbd> |
 
-### Purple Rocket Launcher
+### Purple Rocket Launchers
 
 | **Item** | **Required Content** |
 | - | - |
@@ -208,7 +208,7 @@
 | Maliwan Rocket Launcher | <kbd>Base Game</kbd> |
 | Torgue Rocket Launcher | <kbd>Base Game</kbd> |
 
-### Unique Rocket Launcher
+### Unique Rocket Launchers
 
 | **Item** | **Required Content** |
 | - | - |
@@ -217,7 +217,7 @@
 | Roaster | <kbd>Base Game</kbd> |
 | 12 Pounder | <kbd>Pirate&#x27;s Booty</kbd> |
 
-### Legendary Rocket Launcher
+### Legendary Rocket Launchers
 
 | **Item** | **Required Content** |
 | - | - |
@@ -228,7 +228,7 @@
 | Mongol | <kbd>Base Game</kbd> |
 | Norfleet | <kbd>Base Game</kbd> |
 
-### E-tech Weapon
+### E-tech Weapons
 
 | **Item** | **Required Content** |
 | - | - |
@@ -239,7 +239,7 @@
 | E-tech SMG | <kbd>Base Game</kbd> |
 | E-tech Sniper Rifle | <kbd>Base Game</kbd> |
 
-### Pearlescent Weapon
+### Pearlescent Weapons
 
 | **Item** | **Required Content** |
 | - | - |
@@ -256,7 +256,7 @@
 | Godfinger | <kbd>Digistruct Peak</kbd> |
 | Bekah | <kbd>Digistruct Peak</kbd> |
 
-### Seraph Weapon
+### Seraph Weapons
 
 | **Item** | **Required Content** |
 | - | - |
@@ -276,7 +276,7 @@
 | Seeker | <kbd>Dragon Keep</kbd> |
 | Florentine | <kbd>Dragon Keep</kbd> |
 
-### Effervescent Weapon
+### Effervescent Weapons
 
 | **Item** | **Required Content** |
 | - | - |
@@ -288,7 +288,7 @@
 | Toothpick | <kbd>Fight For Sanctuary</kbd> |
 | World Burn | <kbd>Fight For Sanctuary</kbd> |
 
-### Purple Shield
+### Purple Shields
 
 | **Item** | **Required Content** |
 | - | - |
@@ -302,7 +302,7 @@
 | Spike Shield | <kbd>Base Game</kbd> |
 | Turtle Shield | <kbd>Base Game</kbd> |
 
-### Unique Shield
+### Unique Shields
 
 | **Item** | **Required Content** |
 | - | - |
@@ -316,7 +316,7 @@
 | Manly Man Shield | <kbd>Pirate&#x27;s Booty</kbd> |
 | The Rough Rider | <kbd>Hammerlock&#x27;s Hunt</kbd> |
 
-### Legendary Shield
+### Legendary Shields
 
 | **Item** | **Required Content** |
 | - | - |
@@ -332,7 +332,7 @@
 | Impaler | <kbd>Base Game</kbd> |
 | The Cradle | <kbd>Base Game</kbd> |
 
-### Blue Class Mod
+### Blue Class Mods
 
 | **Item** | **Required Content** |
 | - | - |
@@ -347,7 +347,7 @@
 | Blue Survivor / Hoarder / Witch / Veteran / Reaper / Sweetheart | <kbd>Base Game</kbd> |
 | Blue Rouge / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
 
-### Purple Class Mod
+### Purple Class Mods
 
 | **Item** | **Required Content** |
 | - | - |
@@ -362,7 +362,7 @@
 | Purple Survivor / Hoarder / Witch / Veteran / Reaper / Sweetheart | <kbd>Base Game</kbd> |
 | Purple Rouge / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
 
-### Legendary Class Mod
+### Legendary Class Mods
 
 | **Item** | **Required Content** |
 | - | - |
@@ -372,7 +372,7 @@
 | Legendary Ninja / Hoarder / Cat / Pointman / Torch / Catalyst | <kbd>Digistruct Peak</kbd> |
 | Legendary Sniper / Titan / Nurse / Ranger / Reaper / Roboteer | <kbd>Digistruct Peak</kbd> |
 
-### Purple Grenade
+### Purple Grenades
 
 | **Item** | **Required Content** |
 | - | - |
@@ -386,7 +386,7 @@
 | gurnade | <kbd>Base Game</kbd> |
 | Transfusion | <kbd>Base Game</kbd> |
 
-### Unique Grenade
+### Unique Grenades
 
 | **Item** | **Required Content** |
 | - | - |
@@ -400,7 +400,7 @@
 | Blue Magic Missile | <kbd>Dragon Keep</kbd> |
 | Purple Magic Missile | <kbd>Dragon Keep</kbd> |
 
-### Legendary Grenade
+### Legendary Grenades
 
 | **Item** | **Required Content** |
 | - | - |
@@ -417,7 +417,7 @@
 | Chain Lightning | <kbd>Dragon Keep</kbd> |
 | Fire Storm | <kbd>Dragon Keep</kbd> |
 
-### Purple Relic
+### Purple Relics
 
 | **Item** | **Required Content** |
 | - | - |
@@ -439,7 +439,7 @@
 | Torgue Allegiance Relic | <kbd>Base Game</kbd> |
 | Vladof Allegiance Relic | <kbd>Base Game</kbd> |
 
-### Unique Relic
+### Unique Relics
 
 | **Item** | **Required Content** |
 | - | - |
@@ -454,7 +454,7 @@
 | Mysterious Amulet | <kbd>Dragon Keep</kbd> |
 | Winter is Over | <kbd>Fight For Sanctuary</kbd> |
 
-### E-tech Relic
+### E-tech Relics
 
 | **Item** | **Required Content** |
 | - | - |
@@ -463,7 +463,7 @@
 | Skin of the Ancients | <kbd>UVHM Pack</kbd> |
 | Blood of the Ancients | <kbd>UVHM Pack</kbd> |
 
-### Seraph Item
+### Seraph Items
 
 | **Item** | **Required Content** |
 | - | - |
@@ -482,7 +482,7 @@
 | Blockade | <kbd>Dragon Keep</kbd> |
 | Antagonist | <kbd>Dragon Keep</kbd> |
 
-### Effervescent Item
+### Effervescent Items
 
 | **Item** | **Required Content** |
 | - | - |
