@@ -1,3 +1,4 @@
+This page contains a comprehensive list of every item that can be included in Loot Randomizer seeds. Each item is organized by its type, as per the "hint" that would be provided by a source that has been assigned that item. For example, if Savage Lee drops a hint that says "Purple Pistol", it could be any of the items listed here under "Purple Pistols."
 
 ### Purple Pistols
 
@@ -61,6 +62,7 @@
 
 | **Item** | **Required Content** |
 | - | - |
+| Gearbox Assault Rifle | <kbd>Base Game</kbd> |
 | Hail | <kbd>Base Game</kbd> |
 | Scorpio | <kbd>Base Game</kbd> |
 | Evil Smasher | <kbd>Base Game</kbd> |
@@ -140,6 +142,7 @@
 
 | **Item** | **Required Content** |
 | - | - |
+| Gearbox SMG | <kbd>Base Game</kbd> |
 | Lascaux | <kbd>Base Game</kbd> |
 | Bad Touch | <kbd>Base Game</kbd> |
 | Good Touch | <kbd>Base Game</kbd> |
@@ -176,6 +179,7 @@
 
 | **Item** | **Required Content** |
 | - | - |
+| Gearbox Sniper Rifle | <kbd>Base Game</kbd> |
 | Fremington&#x27;s Edge | <kbd>Base Game</kbd> |
 | Buffalo | <kbd>Base Game</kbd> |
 | Trespasser | <kbd>Base Game</kbd> |
@@ -345,7 +349,7 @@
 | Blue Spy / Tank / Trickster / Specialist / Wound / Prodigy | <kbd>Base Game</kbd> |
 | Blue Stalker / Titan / Warder / Tactician / Blister / Catalyst | <kbd>Base Game</kbd> |
 | Blue Survivor / Hoarder / Witch / Veteran / Reaper / Sweetheart | <kbd>Base Game</kbd> |
-| Blue Rouge / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
+| Blue Rogue / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
 
 ### Purple Class Mods
 
@@ -360,7 +364,7 @@
 | Purple Spy / Tank / Trickster / Specialist / Wound / Prodigy | <kbd>Base Game</kbd> |
 | Purple Stalker / Titan / Warder / Tactician / Blister / Catalyst | <kbd>Base Game</kbd> |
 | Purple Survivor / Hoarder / Witch / Veteran / Reaper / Sweetheart | <kbd>Base Game</kbd> |
-| Purple Rouge / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
+| Purple Rogue / Monk / Cleric / Ranger / Barbarian / Necromancer | <kbd>Dragon Keep</kbd> |
 
 ### Legendary Class Mods
 
