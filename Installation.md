@@ -1,4 +1,4 @@
-# Installing Borderlands Commander
+# Installing Loot Randomizer
 
 1. [Install/update UnrealEngine PythonSDK](https://bl-sdk.github.io/) if you have not already. *Note that your Mod Menu must be version 2.3 or later;* check Mods > General from the main menu.
 
