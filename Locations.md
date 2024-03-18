@@ -39,7 +39,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Prospector Zeke | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Mobley | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Gettle | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Badass Creeper | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
+| Enemy | Badass Creeper | <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Henry | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Requisition Officer | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Old Slappy | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
@@ -76,7 +76,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | The Warrior | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Terramorphous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Enemy | Loot Midget | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Loot Midget (Doctor&#x27;s Orders) | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Loot Midget (Doctor&#x27;s Orders) | <kbd>7%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Chubby/Tubby | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
 | Enemy | GOD-liath | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Evolved Enemies</kbd> |
 | Enemy | Ultimate Badass Varkid | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> <kbd>Evolved Enemies</kbd> |
@@ -116,12 +116,12 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | You Are Cordially Invited: Tea Party | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Mine, All Mine | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Pretty Good Train Robbery | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | The Good, the Bad, and the Mordecai | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
+| Mission | The Good, the Bad, and the Mordecai | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Bandit Slaughter: Round 1 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Bandit Slaughter: Round 2 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Bandit Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Bandit Slaughter: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Bandit Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| Mission | Bandit Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Won&#x27;t Get Fooled Again | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Claptrap&#x27;s Birthday Bash! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Slap-Happy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -152,8 +152,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Creature Slaughter: Round 2 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Creature Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Creature Slaughter: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Creature Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Doctor&#x27;s Orders | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Creature Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| Mission | Doctor&#x27;s Orders | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Animal Rights | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Rakkaholics Anonymous (Turn in Mordecai) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Rakkaholics Anonymous (Turn in Moxxi) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -191,11 +191,11 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Hyperion Slaughter: Round 2 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Hyperion Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Hyperion Slaughter: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Hyperion Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | The Lost Treasure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Hyperion Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| Mission | The Lost Treasure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | The Great Escape | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Chosen One | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Capture the Flags | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Capture the Flags | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | This Just In | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Uncle Teddy (Turn in Una) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Uncle Teddy (Turn in Hyperion) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -251,10 +251,10 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Message In A Bottle (Magnys Lighthouse) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Faster Than the Speed of Love | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Catch-A-Ride, and Also Tetanus | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Treasure of the Sands | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Treasure of the Sands | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Hyperius the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Raid Enemies</kbd> |
-| Mission | Master Gee the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Raid Enemies</kbd> |
-| Other | Oasis Seraph Vendor | <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
+| Mission | Master Gee the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Other | Oasis Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 
 ### Mr. Torgue&#x27;s Campaign of Carnage
 
@@ -299,9 +299,9 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | My Husband the Skag (Spare Uriah) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Say That To My Face | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Commercial Appeal | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Pete the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Raid Enemies</kbd> |
-| Other | Badass Crater Seraph Vendor | <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
-| Other | Torgue Vendor | <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
+| Mission | Pete the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Other | Badass Crater Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
+| Other | Torgue Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 
 ### Sir Hammerlock&#x27;s Big Game Hunt
 
@@ -324,16 +324,16 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Still Just a Borok in a Cage | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Egg on Your Face | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Palling Around | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | I Like My Monsters Rare | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | I Like My Monsters Rare | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Ol&#x27; Pukey | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Nakayama-rama | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Rakk Dahlia Murder | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Urine, You&#x27;re Out | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Urine, You&#x27;re Out | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Follow The Glow | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Big Feet | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Now You See It | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Voracidous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Raid Enemies</kbd> |
-| Other | Hunter&#x27;s Grotto Seraph Vendor | <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
+| Other | Hunter&#x27;s Grotto Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 
 ### Tiny Tina&#x27;s Assault on Dragon Keep
 
@@ -402,18 +402,18 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | The Amulet (Punch Miz In The Face) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Pet Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Feed Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Raiders of the Last Boss | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Raid Enemies</kbd> |
-| Mission | Post-Crumpocalyptic | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Raiders of the Last Boss | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Mission | Post-Crumpocalyptic | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Find Murderlin&#x27;s Temple | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Magic Slaughter: Round 1 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Magic Slaughter: Round 2 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Magic Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Magic Slaughter: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Magic Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Magic Slaughter: Badass Round | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| Mission | Magic Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| Mission | Magic Slaughter: Badass Round | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | The Magic of Childhood | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Other | Mimic Chest | <kbd>25%</kbd> <kbd>25%</kbd> <kbd>25%</kbd> <kbd>25%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Flamerock Refuge Seraph Vendor | <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
+| Other | Flamerock Refuge Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 | Other | Butt Stallion Fart | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 
@@ -442,7 +442,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Cadeuceus | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Vaughnguard | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Hunt is Vaughn | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | A Most Cacophonous Lure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Raid Enemies</kbd> |
+| Mission | A Most Cacophonous Lure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
 | Mission | Claptocurrency | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Oddest Couple | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Sirentology | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -461,7 +461,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Sully the Blacksmith | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Pumpkin Kingpin/Jacques O&#x27;Lantern | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Clark the Combusted Cryptkeeper | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | The Bloody Harvest | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | The Bloody Harvest | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Trick or Treat | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 
 ### Headhunter 2: Wattle Gobbler
@@ -487,16 +487,16 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Moretus, Tribute of Sawtooth Cauldron | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Bailly, Tribute of Sawtooth Cauldron | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Ravenous Wattle Gobbler | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | The Hunger Pangs | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | The Hunger Pangs | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Grandma Flexington&#x27;s Story | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Grandma Flexington&#x27;s Story: Raid Difficulty | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Mission | Grandma Flexington&#x27;s Story: Raid Difficulty | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
 
 ### Headhunter 3: Mercenary Day
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
 | Enemy | The Abominable Mister Tinder Snowflake | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Get Frosty | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Get Frosty | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Special Delivery | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 
 ### Headhunter 4: Wedding Day Massacre
@@ -514,7 +514,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Ed | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Stella | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Innuendobot 5000 | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Mission | A Match Made on Pandora | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | A Match Made on Pandora | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Learning to Love | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Other | Loot Leprechaun | <kbd>7%</kbd> | <kbd>Miscellaneous</kbd> |
 
@@ -525,7 +525,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Son of Crawmerax the Invincible | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | The Invincible Son of Crawmerax the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>33%</kbd> | <kbd>Slow Enemies</kbd> <kbd>Raid Enemies</kbd> |
 | Enemy | Sparky, Son of Flynt | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Fun, Sun, and Guns | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Mission | Fun, Sun, and Guns | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Victims of Vault Hunters | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 
 ### Ultimate Vault Hunter Upgrade Pack 2
@@ -544,5 +544,5 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Saturn v2.0 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Digistruct Enemies</kbd> |
 | Enemy | 010011110100110101000111-010101110101010001001000 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Digistruct Enemies</kbd> |
 | Mission | Dr. T and the Vault Hunters | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | A History of Simulated Violence | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
-| Mission | More History of Simulated Violence | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Mission | A History of Simulated Violence | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
+| Mission | More History of Simulated Violence | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raid Enemies</kbd> |
