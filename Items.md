@@ -4,14 +4,14 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 | **Item** | **Required Content** |
 | - | - |
-| Bandit Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Tediore Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Dahl Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Vladof Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Torgue Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Maliwan Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Jakobs Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Hyperion Pistol | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
+| Bandit Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Tediore Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Dahl Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Vladof Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Torgue Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Maliwan Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Jakobs Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Hyperion Pistol | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique Pistols
 
@@ -53,10 +53,10 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 | **Item** | **Required Content** |
 | - | - |
-| Bandit Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Dahl Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Jakobs Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Torgue Assault Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
+| Bandit Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Dahl Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Jakobs Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Torgue Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique Assault Rifles
 
@@ -90,11 +90,11 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 | **Item** | **Required Content** |
 | - | - |
-| Bandit Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Tediore Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Torgue Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Jakobs Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Hyperion Shotgun | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
+| Bandit Shotgun | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Tediore Shotgun | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Torgue Shotgun | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Jakobs Shotgun | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Hyperion Shotgun | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique Shotguns
 
@@ -132,11 +132,11 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 | **Item** | **Required Content** |
 | - | - |
-| Bandit SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Tediore SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Dahl SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Maliwan SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Hyperion SMG | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
+| Bandit SMG | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Tediore SMG | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Dahl SMG | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Maliwan SMG | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Hyperion SMG | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique SMGs
 
@@ -169,11 +169,11 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 | **Item** | **Required Content** |
 | - | - |
-| Dahl Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Vladof Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Maliwan Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Jakobs Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
-| Hyperion Sniper Rifle | <kbd>Dragon Keep</kbd>or <kbd>Base Game</kbd> |
+| Dahl Sniper Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Vladof Sniper Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Maliwan Sniper Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Jakobs Sniper Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Hyperion Sniper Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique Sniper Rifles
 
