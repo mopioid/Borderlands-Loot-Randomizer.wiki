@@ -1,6 +1,6 @@
 This page describes every location that can be assigned drops in Loot Randomizer seeds.
 
-Each location describes its "Rolls." This represents the number of times the location can provide loot each time it is engaged with, and the chance for each time. For example, each time Terramorphous the Invincible is killed, it rolls two 100% drops and two 50% drops, so it will provide anywhere from 2 to 4 of its item.
+Each location describes its "Rolls." This represents the number of times the location can provide loot each time it is engaged with, and the chance for each time. For example, each time Terramorphous the Invincible is killed, it rolls three 100% drops and three 50% drops, so it will provide anywhere from 3 to 6 of its item.
 
 Each location also describes its "Required Settings." For the location to be included in a seed, each of these settings must be enabled when configuring the seed.
 
