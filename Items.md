@@ -57,6 +57,7 @@ This page contains a comprehensive list of every item that can be included in Lo
 | Dahl Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 | Jakobs Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 | Torgue Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
+| Vladof Assault Rifle | <kbd>Base Game</kbd> or <kbd>Dragon Keep</kbd> |
 
 ### Unique Assault Rifles
 
