@@ -49,8 +49,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Tector Hodunk | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Blue | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Daisy | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Sinkhole | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Shorty | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Sinkhole | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
+| Enemy | Shorty | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Laney White | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Smash-Head | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Rakkman | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -63,9 +63,10 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Mad Dog | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | McNally | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Foreman Jasper/Rusty | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Hacked Overseer | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | BNK-3R | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Jim Kepler | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Dukino&#x27;s Mom | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Dukino&#x27;s Mom | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Donkey Mong | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | King Mong | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Geary | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -82,7 +83,63 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | GOD-liath | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Evolved Enemies</kbd> |
 | Enemy | Ultimate Badass Varkid | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> <kbd>Evolved Enemies</kbd> |
 | Enemy | Vermivorous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> <kbd>Raid Enemies</kbd><br /><kbd>Evolved Enemies</kbd> |
-| Enemy | Enchanted Skeleton | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
+| Enemy | Toothless Terry | <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Short Missions</kbd> <kbd>Slow Enemies</kbd><br /><kbd>Mission Enemies</kbd> |
+| Enemy | Lieutenant White | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Lieutenant Hoffman | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Captain Scarlett | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Leviathan | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slow Enemies</kbd><br /><kbd>Mission Enemies</kbd> |
+| Enemy | Gladiator Goliath | <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Hamhock the Ham | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Anonymous Troll Face | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Sully the Stabber | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Enrique | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | The Monster Truck | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Chubby Rakk (Gas Guzzlers) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | BuffGamer G | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Game Critic Extraordinaire | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Der Monstrositat | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Rakkanoth | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Arguk the Butcher | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | -=nOObkiLLer=- | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | xxDatVaultHuntrxx | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | 420_E-Sports_Masta | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | [720NoScope]Headshotz | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Unmotivated Golem | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Maxibillion | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Magical Spider | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Magical Orc | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Sir Boil | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Sir Mash | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Sir Stew | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Wizard | <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Rare Enemies</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Badass Wizard | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Rare Enemies</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Canine | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Molehill | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Edgar | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Simon | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Warlord Slog | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Enemies</kbd> |
+| Enemy | King of Orks | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Enemies</kbd> <kbd>Evolved Enemies</kbd> |
+| Enemy | Pizza-Addicted Skag | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Loot Midget (Space Cowboy) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Dr. Zed&#x27;s Experiment | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | The Dark Web | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Bandit Leader (Nomad) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Bandit Leader (Marauder) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Jerry | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | The Rat in the Hat | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Chef Gouda Remsay | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Chef Brulee | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Chef Bork Bork | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Glasspool, Tribute of Wurmwater | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | William, Tribute of Wurmwater | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Axel, Tribute of Opportunity | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Rose, Tribute of Opportunity | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Sully the Blacksmith | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Son of Crawmerax the Invincible | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | BLNG Loader | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Ed | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Stella | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Innuendobot 5000 | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Mission | This Town Ain&#x27;t Big Enough | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Shielded Favors | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Symbiosis | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -107,7 +164,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Cult Following: The Enkindling | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | No Vacancy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Too Close For Missiles | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Positive Self Image | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Positive Self Image | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Splinter Group | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Out of Body Experience (Turn in Marcus) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Out of Body Experience (Turn in Dr. Zed) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -129,7 +186,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Slap-Happy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Hidden Journals | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Torture Chairs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Arms Dealing | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Arms Dealing | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Stalker of Stalkers | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Best Mother&#x27;s Day Ever | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Overlooked: Medicine Man | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -184,7 +241,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Monster Mash (Part 3) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Kill Yourself (Do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Kill Yourself (Don&#x27;t do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Customer Service | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Customer Service | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | To Grandmother&#x27;s House We Go | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | A Real Boy: Clothes Make the Man | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | A Real Boy: Face Time | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -217,21 +274,16 @@ Each location also describes its "Required Settings." For the location to be inc
 | - | - | - | - |
 | Enemy | No-Beard | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Tinkles | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | The Big Sleep | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Sandman | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | The Big Sleep | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
+| Enemy | Sandman | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Grendel | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Benny the Booster | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Deckhand | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Toothless Terry | <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Short Missions</kbd> <kbd>Slow Enemies</kbd><br /><kbd>Mission Enemies</kbd> |
+| Enemy | Deckhand | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | P3RV-E | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | H3RL-E | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | DJ Tanner | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Mr. Bubbles | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Mr. Bubbles | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
 | Enemy | Lil&#x27; Sis | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
-| Enemy | Lieutenant White | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Lieutenant Hoffman | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Captain Scarlett | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Leviathan | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slow Enemies</kbd><br /><kbd>Mission Enemies</kbd> |
 | Enemy | Hyperius the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Enemy | Master Gee the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Mission | Message in a Bottle (Oasis) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -241,7 +293,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Giving Jocko A Leg Up | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Wingman | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Smells Like Victory | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Declaration Against Independents | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Declaration Against Independents | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Ye Scurvy Dogs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Message in a Bottle (Wurmwater) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Message in a Bottle (Hayter&#x27;s Folly) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -253,7 +305,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Whoops | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Freedom of Speech | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Message In A Bottle (Magnys Lighthouse) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Faster Than the Speed of Love | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Faster Than the Speed of Love | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Catch-A-Ride, and Also Tetanus | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Treasure of the Sands | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Hyperius the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
@@ -264,17 +316,8 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Enemy | Gladiator Goliath | <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Pete&#x27;s Burner | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Enemy | Hamhock the Ham | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Anonymous Troll Face | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Sully the Stabber | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Enrique | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Motor Momma | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | The Monster Truck | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Chubby Rakk (Gas Guzzlers) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | BuffGamer G | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Game Critic Extraordinaire | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Piston/Badassasarus Rex | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Pyro Pete the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Mission | Tier 2 Battle: Appetite for Destruction | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
@@ -286,9 +329,9 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Totally Recall | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Mother-Lover (Turn in Scooter) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Mother-Lover (Turn in Moxxi) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Tier 2 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Tier 3 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Tier 3 Rematch: The Death Race | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Tier 2 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
+| Mission | Tier 3 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
+| Mission | Tier 3 Rematch: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Number One Fan | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Walking the Dog | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Monster Hunter | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -314,10 +357,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
 | Enemy | Bulstoss | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Der Monstrositat | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Arizona | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
+| Enemy | Arizona | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | The Bulwark | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Rakkanoth | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Woundspike | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Dribbles | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Rouge | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -328,7 +369,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Dexiduous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Mission | An Acquired Taste | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Still Just a Borok in a Cage | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Egg on Your Face | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
+| Mission | Egg on Your Face | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Vehicle Missions</kbd> |
 | Mission | Palling Around | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | I Like My Monsters Rare | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Ol&#x27; Pukey | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -350,44 +391,24 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Warlord Grug | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Warlord Turge | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Duke of Ork | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Evolved Enemies</kbd> |
-| Enemy | Arguk the Butcher | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | -=nOObkiLLer=- | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | xxDatVaultHuntrxx | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | 420_E-Sports_Masta | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | [720NoScope]Headshotz | <kbd>10%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | King Aliah | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | King Crono | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | King Seth | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | King Nazar | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Unmotivated Golem | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Spiderpants | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> <kbd>Very Rare Enemies</kbd> |
-| Enemy | Maxibillion | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Magical Spider | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Magical Orc | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Spiderpants | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> <kbd>Very Rare Enemies</kbd> |
 | Enemy | Iron GOD | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> <kbd>Raid Enemies</kbd><br /><kbd>Evolved Enemies</kbd> |
 | Enemy | Gold Golem | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | The Darkness | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Sir Boil | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Sir Mash | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Sir Stew | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Sorcerer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Fire Mage | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Necromancer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Wizard | <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Rare Enemies</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Badass Sorcerer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Badass Fire Mage | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Badass Necromancer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Badass Wizard | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Rare Enemies</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Canine | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Molehill | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Handsome Dragon | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Edgar | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Simon | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Sorcerer&#x27;s Daughter | <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Handsome Sorcerer | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | The Ancient Dragons of Destruction | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
-| Enemy | Warlord Slog | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Enemies</kbd> |
-| Enemy | King of Orks | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Enemies</kbd> <kbd>Evolved Enemies</kbd> |
 | Mission | Fake Geek Guy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Roll Insight | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Ell in Shining Armor (Skimpy Armor) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -421,7 +442,6 @@ Each location also describes its "Required Settings." For the location to be inc
 | Other | Mimic Chest | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
 | Other | Flamerock Refuge Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 | Other | Butt Stallion Fart | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 
 ### Commander Lilith &amp; the Fight for Sanctuary
 
@@ -430,24 +450,20 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Sand Worm | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Enemy | New Pandora Soldier | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Enemy | Infected Badass Sprout | <kbd>7%</kbd> | <kbd>Mob Farms</kbd> |
+| Enemy | Loot Nest | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Ghost | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Uranus | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Cassius | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Loot Midget (Space Cowboy) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Dr. Zed&#x27;s Experiment | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | The Dark Web | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Cassius | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Bolson | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Angvar | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Tetra | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Hoffman | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Bandit Leader (Nomad) | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Bandit Leader (Marauder) | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Haderax The Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Other | Writhing Deep Dune Raider Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Mission | Space Cowboy | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Hypocritical Oath | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Cadeuceus | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | The Vaughnguard | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | The Vaughnguard | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Hunt is Vaughn | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | A Most Cacophonous Lure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raid Enemies</kbd> |
 | Mission | Claptocurrency | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -465,7 +481,7 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Enemy | Sully the Blacksmith | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Enchanted Skeleton | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
 | Enemy | Pumpkin Kingpin/Jacques O&#x27;Lantern | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Clark the Combusted Cryptkeeper | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slow Enemies</kbd><br /><kbd>Mission Enemies</kbd> |
 | Mission | The Bloody Harvest | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
@@ -475,24 +491,16 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Enemy | The Rat in the Hat | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Chef Gouda Remsay | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Chef Brulee | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Chef Bork Bork | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Glasspool, Tribute of Wurmwater | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | William, Tribute of Wurmwater | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Axel, Tribute of Opportunity | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Rose, Tribute of Opportunity | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Fiona, Tribute of Sanctuary | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Max, Tribute of Sanctuary | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Strip, Tribute of Southern Shelf | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Flay, Tribute of Southern Shelf | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Fuse, Tribute of Frostburn | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Cynder, Tribute of Frostburn | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Annie, Tribute of Lynchwood | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Garret, Tribute of Lynchwood | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Moretus, Tribute of Sawtooth Cauldron | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Bailly, Tribute of Sawtooth Cauldron | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Fiona, Tribute of Sanctuary | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Max, Tribute of Sanctuary | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Strip, Tribute of Southern Shelf | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Flay, Tribute of Southern Shelf | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Fuse, Tribute of Frostburn | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Cynder, Tribute of Frostburn | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Annie, Tribute of Lynchwood | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Garret, Tribute of Lynchwood | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Moretus, Tribute of Sawtooth Cauldron | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
+| Enemy | Bailly, Tribute of Sawtooth Cauldron | <kbd>100%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Ravenous Wattle Gobbler | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | The Hunger Pangs | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Grandma Flexington&#x27;s Story | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -510,17 +518,13 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Enemy | BLNG Loader | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | Colin Zaford | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Bridget Hodunk | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Sigmand | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Ikaroa | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Moby | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Fire Crak&#x27;n | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Rue, The Love Thresher | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Ed | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Stella | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
-| Enemy | Innuendobot 5000 | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Enemies</kbd> |
+| Enemy | Rue, The Love Thresher | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | A Match Made on Pandora | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Learning to Love | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Other | Loot Leprechaun | <kbd>7%</kbd> | <kbd>Miscellaneous</kbd> |
@@ -529,7 +533,6 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Enemy | Son of Crawmerax the Invincible | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Enemies</kbd> |
 | Enemy | The Invincible Son of Crawmerax the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Raid Enemies</kbd> |
 | Enemy | Sparky, Son of Flynt | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | Fun, Sun, and Guns | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
