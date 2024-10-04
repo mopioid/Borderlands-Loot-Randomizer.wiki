@@ -1,4 +1,4 @@
-This page describes every location that can be assigned drops in Loot Randomizer seeds.
+This page describes every location that can be assigned drops in Loot Randomizer seeds in Borderlands 2.
 
 Each location describes its "Rolls." This represents the number of times the location can provide loot each time it is engaged with, and the chance for each time. For example, each time Terramorphous the Invincible is killed, it rolls three 100% drops and three 50% drops, so it will provide anywhere from 3 to 6 of its item.
 
