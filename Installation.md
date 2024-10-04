@@ -1,5 +1,3 @@
-# Installing Loot Randomizer
-
 1. [Install/update UnrealEngine PythonSDK](https://bl-sdk.github.io/) if you have not already. *Note that your Mod Menu must be version 2.5 or later;* check Mods > General from the main menu.
 
 2. Download `LootRandomizer.zip` for the [latest release of Loot Randomizer](https://github.com/mopioid/Borderlands-Loot-Randomizer/releases).
