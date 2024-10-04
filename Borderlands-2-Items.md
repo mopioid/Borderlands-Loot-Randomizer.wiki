@@ -1,4 +1,6 @@
-This page contains a comprehensive list of every item that can be included in Loot Randomizer seeds in Borderlands 2. Each item is organized by its type, as per the "hint" that would be provided by a source that has been assigned that item. For example, if Savage Lee drops a hint that says "Purple Pistol", it could be any of the items listed here under "Purple Pistols."
+This page contains a comprehensive list of every item that can be included in Loot Randomizer seeds in Borderlands 2.
+
+Each item is organized by its type, as per the "hint" that would be provided by a source that has been assigned that item. For example, if Savage Lee drops a hint that says "Purple Pistol", it could be any of the items listed here under "Purple Pistols."
 
 ### Purple Pistols
 
