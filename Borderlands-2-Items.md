@@ -2,6 +2,8 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 Each item is organized by its type, as per the "hint" that would be provided by a source that has been assigned that item. For example, if Savage Lee drops a hint that says "Purple Pistol", it could be any of the items listed here under "Purple Pistols."
 
+"Purple" weapons will drop their Gemstone variants in seeds with Dragon Keep enabled.
+
 ### Purple Pistols
 
 | **Item** | **Required Content** |
