@@ -132,7 +132,7 @@ Each item is organized by its type, as per the "hint" that would be provided by 
 | Frostfire | <kbd>Base Game</kbd> |
 | Fast Talker | <kbd>Base Game</kbd> |
 | /He4rtf;ull Spl0Dge..r | <kbd>Claptastic Voyage</kbd> |
-| %Cu+ie^_^ki||er | <kbd>Claptastic Voyage</kbd> |
+| %Cu+ie^_^ki\|\|er | <kbd>Claptastic Voyage</kbd> |
 | Boxxy Gunn | <kbd>Holodome</kbd> |
 
 ### Legendary SMGs
