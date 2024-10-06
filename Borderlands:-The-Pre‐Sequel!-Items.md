@@ -2,275 +2,383 @@ This page contains a comprehensive list of every item that can be included in Lo
 
 Each item is organized by its type, as per the "hint" that would be provided by a source that has been assigned that item. For example, if Deadlift drops a hint that says "Purple Pistol", it could be any of the items listed here under "Purple Pistols."
 
-### Borderlands: The Pre-Sequel
+### Purple Pistols
 
-| **Type** | **Location** | **Rolls** | **Required Settings** |
-| - | - | - | - |
-| Mission | Tales from Elpis | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Son of Flamey | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Grandson of Flamey | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Badass Kraggon | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
-| Enemy | Phonic Kraggon | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Mission | Land Among the Stars | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Follow Your Heart | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Delivery Confirmationist | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Deadlift | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Last Requests | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Tom Thorson | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Squat | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Nel (Called a Dick) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Nel | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Nova? No Problem! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Janey&#x27;s Chest | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Janey&#x27;s Safe | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Torgue-o! Torgue-o! (Turn in Janey) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Torgue-o! Torgue-o! (Turn in Lava) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Antagonized Kraggon | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Isaiah&#x27;s Loot | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Oscar | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Wherefore Art Thou? | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Vehicle Missions</kbd> |
-| Enemy | Maureen | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Vehicle Missions</kbd><br /><kbd>Mission Locations</kbd> |
-| Mission | All the Little Creatures | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Not-So-Cute Tork | <kbd>33%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Even-More-Disgusting Tork | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | ART THOU BADASS ENOUGH? | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Swagman (Stanton&#x27;s Liver) | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Obelisk Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Recruitment Drive | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
-| Enemy | Magma Rivers | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Wally Wrong | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Fair Dinkum | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Triton Flats Hidden Treasure | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | The Empty Billabong | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Jolly Swagman | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Red | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Belly | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Grinders | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
-| Enemy | Grinder Buggy | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Rooster Booster | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | To Arms! | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
-| Enemy | PLA Member Tim Pot | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | PLA Member Tom Pot | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | PLA Member Tum Pot | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Bunch of Ice Holes (Turn in Nurse Nina) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Bunch of Ice Holes (Turn in B4R-BOT) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Giant Shuggurath of Ice | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Pop Racing | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
-| Enemy | Lunestalker Snr | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Zapped 1.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Zapped 2.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Zapped 3.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Malfunctioning CL4P-TP | <kbd>15%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Swagman (Outlands Canyon) | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Perfect Timing Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Boomshakalaka | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Dunks Watson | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Space Slam | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Basketball Hoop | <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd><br /><kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Tork Dredger | <kbd>33%</kbd> | <kbd>Mob Farms</kbd> |
-| Other | King of the Hill | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Poop Deck | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Bosun | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | The Secret Chamber | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Other | Zarpedon&#x27;s Stash | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Wiping the Slate | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | No Such Thing as a Free Launch | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Tony Slows | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Cosmo Wishbone | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Neil Parsec | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Nothing is Never an Option | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Boomer | <kbd>100%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Treasures of ECHO Madre | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Other | Research Facility Garbage | <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Rabid Adams | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Another Pickle | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Orphan Rathyd | <kbd>20%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Abbot | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Bruce | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Rough Love | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Meat Head | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Drongo Bones | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Home Delivery | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | What&#x27;s In The Box? | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Felicity Rampant | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Other | Moxxi&#x27;s Toy Box | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Sub-Level 13 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Ghostly Apparition | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Sub-Level 13: Part 2 (Turn in Pickle) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Sub-Level 13: Part 2 (Turn in Schmidt) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | The Voyage of Captain Chef | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | X-STLK-23-3 | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Corporal Bob | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
-| Mission | Boarding Party | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Voice Over | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Hot Head | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Dean | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Cleanliness Uprising | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | An Urgent Message | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Handsome AI | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Paint Job | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Kill Meg | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Meg | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Hyperion Gun Shop | <kbd>7%</kbd> <kbd>7%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Infinite Loop (Restrain CLAP-9000) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Infinite Loop (Restrain DAN-TRP) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | It Ain&#x27;t Rocket Surgery | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Other | Dr. Spara&#x27;s Stash | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Fresh Air | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Dr. Minte | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Lab 19 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Tiny Destroyer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Benjamin Blue | <kbd>100%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Quarantine: Back On Schedule | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Quarantine: Infestation | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | In Perfect Hibernation | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Trouble with Space Hurps | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | One of Us | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Better With Butter | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Slimy Yet Satisfying | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Meat Is Murder | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Vegans Are Weird | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Choice Cut | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Yummy Down On This | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Marinated Morsel | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Free-Range, Farm-Fresh | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Eat At Boil&#x27;s | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Lazlo | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Eradicate! (Destroy CL4P-L3K) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Eradicate! (Secure CL4P-L3K) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Eghood | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | CL4P-L3K | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Don&#x27;t Get Cocky | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
-| Other | Protected Incoming Shipment Chest | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Dan Zando | <kbd>50%</kbd> | <kbd>Vehicle Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Red, Then Dead | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Things That Go Boom | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Lost Legion Courier | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Lost Legion Powersuit Noob | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | To the Moon | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Lost Legion Defector | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Lock and Load | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Picking Up the Pieces | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Scientist Laser Stash | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | These are the Bots | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | The Don | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Return of Captain Chef | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Injured Lost Legion Soldier | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Raum-Kampfjet Mark V | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Other | Compression Chamber Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | 8-bit Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Z8N-TP | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Don&#x27;t Shoot the Messenger | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Hanna | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Opha Superior | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | The Sentinel | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Guardian Hunter (Turn in Sterwin) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Guardian Hunter (Turn in Master Poacher) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Master Poacher | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Sterwin Forever | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Iwajira | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | The Bestest Story Ever Told | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raids</kbd> |
-| Enemy | The Invincible Sentinel | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
+| **Item** | **Required Content** |
+| - | - |
+| Bandit Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Dahl Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Hyperion Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Jakobs Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Maliwan Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Tediore Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Torgue Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Vladof Pistol | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
 
-### The Holodome Onslaught
+### Unique Pistols
 
-| **Type** | **Location** | **Rolls** | **Required Settings** |
-| - | - | - | - |
-| Mission | Digistructed Madness: Round 1 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Digistructed Madness: Round 1 (Turn On Jump Pads) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Enemy | Flameknuckle | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Locations</kbd> |
-| Mission | Digistructed Madness: Round 2 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Digistructed Madness: Round 2 (Build Robot) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Enemy | Powersuit Felicity | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mission Locations</kbd> |
-| Mission | Digistructed Madness: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Digistructed Madness: Round 3 (Help Scientists Escape) | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Enemy | Scientist | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Digistructed Madness: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Digistructed Madness: Round 4 (Destroy Destroyers) | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Enemy | Defense Destroyer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Guardian Pondor / Lost Legion Chosen Powersuit | <kbd>7%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Mob Farms</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Digistructed Madness: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Digistructed Madness: Round 5 (Install Vault Key Pieces) | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Other | Vault Chest | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Digistructed Madness: The Badass Round | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd><br /><kbd>Raids</kbd> |
+| **Item** | **Required Content** |
+| - | - |
+| Gwen&#x27;s Other Head | <kbd>Base Game</kbd> |
+| Globber | <kbd>Base Game</kbd> |
+| Smasher | <kbd>Base Game</kbd> |
+| Cyber Eagle | <kbd>Base Game</kbd> |
+| Probe | <kbd>Base Game</kbd> |
+| Party Popper | <kbd>Claptastic Voyage</kbd> |
+| Hard Reboot | <kbd>Claptastic Voyage</kbd> |
+| T4s-R | <kbd>Holodome</kbd> |
 
-### Claptastic Voyage and Ultimate Vault Hunter Upgrade Pack 2
+### Legendary Pistols
 
-| **Type** | **Location** | **Rolls** | **Required Settings** |
-| - | - | - | - |
-| Enemy | Bug | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Enemy | Insecurity Bot | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Enemy | Virus | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Enemy | Fragmented Bandit | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Other | Popup Ad | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Loot Bug | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Other | Advanced Search Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Spyware Who Came in from the Cold | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
-| Mission | Rose Tinting | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Chip&#x27;s Data Mining Adventure (Kill Shame) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Shame | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Chip&#x27;s Data Mining Adventure (Kill Cookies) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Chip | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | Cookie | <kbd>15%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | 1D-TP | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | 3G0-TP | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Corrosion of Dignity | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Motherlessboard Hidden Stash | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Cluster 99002 0V3RL00K Hidden Stash | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Faptrap | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Denial Subroutine | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | You Can Stop the Music | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Teh Earworm | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Catchy Hook! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Most Requested! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Key Change! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Tween Favorite! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Verse Chorus Verse Chorus Bridge Chorus (x2)! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Sparkly Formula! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Floor Filler! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | Byte Club | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | 5UP4-3G0-TP | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Rex Loader | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | 5UP4-3G0-TP | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | The Temple of Boom (Turn in Tannis) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | The Temple of Boom (Turn in Gladstone) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | The Sponx | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Despair | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Self-Loathing | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Other | Jack&#x27;s Bobble Head | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | A Deadlier Game | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | The Sum of Some Fears | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Other | T.K. Baha&#x27;s Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | ECLIPSE | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
-| Enemy | EOS | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
-| Mission | h4X0rz | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | l33t h4X0rz | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
-| Other | Black Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Red Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Purple Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | 5H4D0W-TP | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Hope | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Self Esteem | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| **Item** | **Required Content** |
+| - | - |
+| Zim | <kbd>Base Game</kbd> |
+| Blowfly | <kbd>Base Game</kbd> |
+| Maggie | <kbd>Base Game</kbd> |
+| Shooterang | <kbd>Base Game</kbd> |
+| 88 Fragnum | <kbd>Base Game</kbd> |
+| Logan&#x27;s Gun | <kbd>Base Game</kbd> |
+| Luck Cannon | <kbd>Claptastic Voyage</kbd> |
+| Proletarian Revolution | <kbd>Claptastic Voyage</kbd> |
 
-### Shock Drop Slaughter Pit
+### Purple Assault Rifles
 
-| **Type** | **Location** | **Rolls** | **Required Settings** |
-| - | - | - | - |
-| Mission | DAHL Combat Training: Round 1 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | DAHL Combat Training: Round 2 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | DAHL Combat Training: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | DAHL Combat Training: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | DAHL Combat Training: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
+| **Item** | **Required Content** |
+| - | - |
+| Bandit Assault Rifle | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Dahl Assault Rifle | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Jakobs Assault Rifle | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Torgue Assault Rifle | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Vladof Assault Rifle | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
 
-### Holiday Events
+### Unique Assault Rifles
 
-| **Type** | **Location** | **Rolls** | **Required Settings** |
-| - | - | - | - |
-| Enemy | Pumpkin Scav | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Other | Bloody Harvest Barrel | <kbd>3%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Celebration Barrel | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Mercenary Day Barrel | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
-| Enemy | Undeadlift | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Merry Scav | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Enemy | Merry Lost Legion | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Enemy | Odjurymir | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
+| **Item** | **Required Content** |
+| - | - |
+| Wallop | <kbd>Base Game</kbd> |
+| Hail | <kbd>Base Game</kbd> |
+| Ice Scream | <kbd>Base Game</kbd> |
+| Ol&#x27; Painful | <kbd>Base Game</kbd> |
+| Boss Nova | <kbd>Base Game</kbd> |
+| Cry Baby | <kbd>Holodome</kbd> |
+| Wiggly Cry Baby | <kbd>Holodome</kbd> |
+
+### Legendary Assault Rifles
+
+| **Item** | **Required Content** |
+| - | - |
+| Major Tom | <kbd>Base Game</kbd> |
+| Hammer Buster II | <kbd>Base Game</kbd> |
+| KerBoom | <kbd>Base Game</kbd> |
+| Shredifier | <kbd>Base Game</kbd> |
+| Fusillade | <kbd>Claptastic Voyage</kbd> |
+
+### Purple Shotguns
+
+| **Item** | **Required Content** |
+| - | - |
+| Bandit Shotgun | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Hyperion Shotgun | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Jakobs Shotgun | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Tediore Shotgun | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Torgue Shotgun | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+
+### Unique Shotguns
+
+| **Item** | **Required Content** |
+| - | - |
+| Boganella | <kbd>Base Game</kbd> |
+| Moonface | <kbd>Base Game</kbd> |
+| Boomacorn | <kbd>Base Game</kbd> |
+| Too Scoops | <kbd>Base Game</kbd> |
+| Bullpup | <kbd>Base Game</kbd> |
+| Octo | <kbd>Base Game</kbd> |
+| Jack-o&#x27;-Cannon | <kbd>Base Game</kbd> |
+| Torguemada | <kbd>Base Game</kbd> |
+| Wombat | <kbd>Base Game</kbd> |
+| Heart Breaker | <kbd>Base Game</kbd> |
+| Company Man | <kbd>Base Game</kbd> |
+| Moonscaper | <kbd>Base Game</kbd> |
+| Party Line | <kbd>Holodome</kbd> |
+
+### Legendary Shotguns
+
+| **Item** | **Required Content** |
+| - | - |
+| Sledge&#x27;s Shotty | <kbd>Base Game</kbd> |
+| Viral Marketer | <kbd>Base Game</kbd> |
+| Striker | <kbd>Base Game</kbd> |
+| Flakker | <kbd>Base Game</kbd> |
+| Flayer | <kbd>Claptastic Voyage</kbd> |
+
+### Purple SMGs
+
+| **Item** | **Required Content** |
+| - | - |
+| Bandit SMG | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Dahl SMG | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Hyperion SMG | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Maliwan SMG | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Tediore SMG | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+
+### Unique SMGs
+
+| **Item** | **Required Content** |
+| - | - |
+| Marek&#x27;s Mouth | <kbd>Base Game</kbd> |
+| Meat Grinder | <kbd>Base Game</kbd> |
+| Black Snake | <kbd>Base Game</kbd> |
+| Fridgia | <kbd>Base Game</kbd> |
+| Frostfire | <kbd>Base Game</kbd> |
+| Fast Talker | <kbd>Base Game</kbd> |
+| /He4rtf;ull Spl0Dge..r | <kbd>Claptastic Voyage</kbd> |
+| %Cu+ie^_^ki||er | <kbd>Claptastic Voyage</kbd> |
+| Boxxy Gunn | <kbd>Holodome</kbd> |
+
+### Legendary SMGs
+
+| **Item** | **Required Content** |
+| - | - |
+| Torrent | <kbd>Base Game</kbd> |
+| Fatale | <kbd>Base Game</kbd> |
+| HellFire | <kbd>Base Game</kbd> |
+| IVF | <kbd>Base Game</kbd> |
+| Cheat Code | <kbd>Claptastic Voyage</kbd> |
+
+### Purple Sniper Rifles
+
+| **Item** | **Required Content** |
+| - | - |
+| Dahl Sniper | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Hyperion Sniper | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Jakobs Sniper | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Maliwan Sniper | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Vladof Sniper | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+
+### Unique Sniper Rifles
+
+| **Item** | **Required Content** |
+| - | - |
+| Wet Week | <kbd>Base Game</kbd> |
+| Razorback | <kbd>Base Game</kbd> |
+| The Machine | <kbd>Base Game</kbd> |
+| Fremington&#x27;s Edge | <kbd>Base Game</kbd> |
+| Plunkett | <kbd>Holodome</kbd> |
+
+### Legendary Sniper Rifles
+
+| **Item** | **Required Content** |
+| - | - |
+| Pitchfork | <kbd>Base Game</kbd> |
+| Invader | <kbd>Base Game</kbd> |
+| Skullmasher | <kbd>Base Game</kbd> |
+| Magma | <kbd>Base Game</kbd> |
+| Longnail | <kbd>Base Game</kbd> |
+| Omni-Cannon | <kbd>Claptastic Voyage</kbd> |
+
+### Purple Lasers
+
+| **Item** | **Required Content** |
+| - | - |
+| Dahl Laser | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Hyperion Laser | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Maliwan Laser | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Tediore Laser | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+
+### Unique Lasers
+
+| **Item** | **Required Content** |
+| - | - |
+| Firestarta | <kbd>Base Game</kbd> |
+| Mining Laser | <kbd>Base Game</kbd> |
+| Lazlo&#x27;s Freezeasy | <kbd>Base Game</kbd> |
+| Vibra-Pulse | <kbd>Base Game</kbd> |
+| E-GUN | <kbd>Base Game</kbd> |
+| Ol&#x27; Rosie | <kbd>Base Game</kbd> |
+| Toby&#x27;s Bright Spadroon | <kbd>Base Game</kbd> |
+| Vandergraffen | <kbd>Base Game</kbd> |
+| Tannis&#x27; Laser of Enlightenment | <kbd>Claptastic Voyage</kbd> |
+| MINAC&#x27;s Atonement | <kbd>Claptastic Voyage</kbd> |
+
+### Legendary Lasers
+
+| **Item** | **Required Content** |
+| - | - |
+| Cat o&#x27; Nine Tails | <kbd>Base Game</kbd> |
+| The ZX-1 | <kbd>Base Game</kbd> |
+| Excalibastard | <kbd>Base Game</kbd> |
+| Min Min Lighter | <kbd>Base Game</kbd> |
+| Longest Yard | <kbd>Claptastic Voyage</kbd> |
+| Absolute Zero | <kbd>Claptastic Voyage</kbd> |
+| Thunderfire | <kbd>Claptastic Voyage</kbd> |
+| Laser Disker | <kbd>Claptastic Voyage</kbd> |
+
+### Purple Rocket Launchers
+
+| **Item** | **Required Content** |
+| - | - |
+| Bandit Rocket Launcher | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Maliwan Rocket Launcher | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Tediore Rocket Launcher | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Torgue Rocket Launcher | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+| Vladof Rocket Launcher | <kbd>Base Game</kbd> or <kbd>Claptastic Voyage</kbd> |
+
+### Unique Rocket Launchers
+
+| **Item** | **Required Content** |
+| - | - |
+| Badaboom | <kbd>Base Game</kbd> |
+| Thingy | <kbd>Base Game</kbd> |
+| Cryophobia | <kbd>Base Game</kbd> |
+| Nukem | <kbd>Base Game</kbd> |
+| Mongol | <kbd>Base Game</kbd> |
+| Volt Thrower | <kbd>Base Game</kbd> |
+| Kaneda&#x27;s Laser | <kbd>Claptastic Voyage</kbd> |
+| Berrigan | <kbd>Holodome</kbd> |
+
+### Purple Shields
+
+| **Item** | **Required Content** |
+| - | - |
+| Shield | <kbd>Base Game</kbd> |
+| Absorb Shield | <kbd>Base Game</kbd> |
+| Adaptive Shield | <kbd>Base Game</kbd> |
+| Amplify Shield | <kbd>Base Game</kbd> |
+| Booster Shield | <kbd>Base Game</kbd> |
+| Maylay Shield | <kbd>Base Game</kbd> |
+| Nova Shield | <kbd>Base Game</kbd> |
+| Spike Shield | <kbd>Base Game</kbd> |
+| Turtle Shield | <kbd>Base Game</kbd> |
+
+### Unique Shields
+
+| **Item** | **Required Content** |
+| - | - |
+| Naught | <kbd>Base Game</kbd> |
+| Asteroid Belt | <kbd>Base Game</kbd> |
+| Deadly Bloom | <kbd>Base Game</kbd> |
+| Haymaker | <kbd>Base Game</kbd> |
+| Miss Moxxi&#x27;s Slammer | <kbd>Base Game</kbd> |
+| Rapid Release | <kbd>Base Game</kbd> |
+| Sunshine | <kbd>Base Game</kbd> |
+| Supernova | <kbd>Base Game</kbd> |
+| Shield of Ages | <kbd>Claptastic Voyage</kbd> |
+
+### Legendary Shields
+
+| **Item** | **Required Content** |
+| - | - |
+| Avalanche | <kbd>Base Game</kbd> |
+| Bigg Thumppr | <kbd>Base Game</kbd> |
+| Black Hole | <kbd>Base Game</kbd> |
+| Fabled Tortoise | <kbd>Base Game</kbd> |
+| Kala | <kbd>Base Game</kbd> |
+| Prismatic Bulwark | <kbd>Base Game</kbd> |
+| Reogenator | <kbd>Base Game</kbd> |
+| The Cradle | <kbd>Base Game</kbd> |
+| The Sham | <kbd>Base Game</kbd> |
+| The Shooting Star | <kbd>Base Game</kbd> |
+| Whisky Tango Foxtrot | <kbd>Base Game</kbd> |
+| M0RQ | <kbd>Claptastic Voyage</kbd> |
+| Rerouter | <kbd>Claptastic Voyage</kbd> |
+
+### Class Mods
+
+| **Item** | **Required Content** |
+| - | - |
+| Bloodthirster / Blaster / Cowgirl / Brotrap / CEO / Big Game Hunter | <kbd>Base Game</kbd> |
+| Cannoness / Obliterator / Crapshooter / Factory Second / Entrepreneur / Sport Hunter | <kbd>Base Game</kbd> |
+| Defender / Equalizer / Desperado / Sapper / Hero / Crème de la Crème | <kbd>Base Game</kbd> |
+| Dominator / Fighter / The Kid / Madtrap / Paragon / Privileged | <kbd>Base Game</kbd> |
+| Dragon / Golem / Bounty Hunter / Overclocker / VIP / Blue Blood | <kbd>Base Game</kbd> |
+| Femme Fatale / Howitzer / Rustler / Piñata / Antagonist / Gentry | <kbd>Base Game</kbd> |
+| Gladiatrix / Mauler / The Lone Star / Loose Cannon / Role Model / Lady | <kbd>Base Game</kbd> |
+| Protector / Mech / Sheriff / Roboninja / Protagonist / Master | <kbd>Base Game</kbd> |
+| Storm / Scorcher / Six-Shooter / Short Circuit / Best Man / Mistress | <kbd>Base Game</kbd> |
+| Hologram / Projector / Illusion / Glitch / Projection / High Definition | <kbd>Holodome</kbd> |
+
+### Legendary Class Mods
+
+| **Item** | **Required Content** |
+| - | - |
+| Celestial Gladiator / Enforcer / Lawbringer / Fragtrap / Doppelganger / Baroness | <kbd>Base Game</kbd> |
+| Eridian Vanquisher | <kbd>Base Game</kbd> |
+| Chronicler Of Elpis | <kbd>Holodome</kbd> |
+
+### Purple Grenades
+
+| **Item** | **Required Content** |
+| - | - |
+| Fire Burst / Tesla / Corrosive Cloud / Cryo | <kbd>Base Game</kbd> |
+| Bouncing Betty | <kbd>Base Game</kbd> |
+| MIRV | <kbd>Base Game</kbd> |
+| Grenade | <kbd>Base Game</kbd> |
+| Singularity | <kbd>Base Game</kbd> |
+| Transfusion | <kbd>Base Game</kbd> |
+
+### Unique Grenades
+
+| **Item** | **Required Content** |
+| - | - |
+| Kiss of Death | <kbd>Base Game</kbd> |
+| Baby Boomer | <kbd>Base Game</kbd> |
+| Contraband Sky Rocket | <kbd>Base Game</kbd> |
+| Snowball | <kbd>Base Game</kbd> |
+| Data Scrubber | <kbd>Claptastic Voyage</kbd> |
+
+### Legendary Grenades
+
+| **Item** | **Required Content** |
+| - | - |
+| Bonus Package | <kbd>Base Game</kbd> |
+| Bouncing Bazza | <kbd>Base Game</kbd> |
+| Fire Bee | <kbd>Base Game</kbd> |
+| Four Seasons | <kbd>Base Game</kbd> |
+| Leech | <kbd>Base Game</kbd> |
+| Nasty Surprise | <kbd>Base Game</kbd> |
+| Pandemic | <kbd>Base Game</kbd> |
+| Quasar | <kbd>Base Game</kbd> |
+| Rolling Thunder | <kbd>Base Game</kbd> |
+| Storm Front | <kbd>Base Game</kbd> |
+| Meganade | <kbd>Claptastic Voyage</kbd> |
+
+### Purple Oz Kits
+
+| **Item** | **Required Content** |
+| - | - |
+| Acrobat Oz Kit | <kbd>Base Game</kbd> |
+| Clear Skies Oz Kit | <kbd>Base Game</kbd> |
+| Bomber Oz Kit | <kbd>Base Game</kbd> |
+| Hyperventilator Oz Kit | <kbd>Base Game</kbd> |
+| Juggernaut Oz Kit | <kbd>Base Game</kbd> |
+| Precision Strike Oz Kit | <kbd>Base Game</kbd> |
+| Strafing Run Oz Kit | <kbd>Base Game</kbd> |
+| Tranquility Oz Kit | <kbd>Base Game</kbd> |
+| Shotgun Duality Oz Kit | <kbd>Base Game</kbd> |
+| Sniper Duality Oz Kit | <kbd>Base Game</kbd> |
+| Laser Duality Oz Kit | <kbd>Base Game</kbd> |
+| Assault Rifle Duality Oz Kit | <kbd>Base Game</kbd> |
+| Pistol Duality Oz Kit | <kbd>Base Game</kbd> |
+| SMG Duality Oz Kit | <kbd>Base Game</kbd> |
+| Launcher Duality Oz Kit | <kbd>Base Game</kbd> |
+| Shield Duality Oz Kit | <kbd>Base Game</kbd> |
+
+### Unique Oz Kits
+
+| **Item** | **Required Content** |
+| - | - |
+| Cathartic Oz Kit | <kbd>Base Game</kbd> |
+| Freedom Oz Kit | <kbd>Base Game</kbd> |
+| Invigoration Oz Kit | <kbd>Base Game</kbd> |
+| Springs&#x27; Oz Kit | <kbd>Base Game</kbd> |
+| Systems Purge | <kbd>Base Game</kbd> |
+
+### Legendary Oz Kits
+
+| **Item** | **Required Content** |
+| - | - |
+| 3DD1.E | <kbd>Base Game</kbd> |
+| Ack Ack | <kbd>Base Game</kbd> |
+| Moonlight Saga | <kbd>Base Game</kbd> |
+| Oxidizer | <kbd>Base Game</kbd> |
+| Support Relay | <kbd>Base Game</kbd> |
