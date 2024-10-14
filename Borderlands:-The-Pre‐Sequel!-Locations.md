@@ -101,6 +101,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Sub-Level 13: Part 2 (Turn in Pickle) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Sub-Level 13: Part 2 (Turn in Schmidt) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | The Voyage of Captain Chef | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Other | Playing Chicken Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | X-STLK-23-3 | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Corporal Bob | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
 | Mission | Boarding Party | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -149,8 +150,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Things That Go Boom | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Lost Legion Courier | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
 | Enemy | Lost Legion Powersuit Noob | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Mission | To the Moon | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Lost Legion Defector | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
+| Mission | To the Moon | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
+| Enemy | Lost Legion Defector | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
 | Mission | Lock and Load | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Picking Up the Pieces | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Other | Scientist Laser Stash | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
@@ -206,8 +207,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Fragmented Bandit | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Other | Popup Ad | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | Loot Bug | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Other | Advanced Search Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Mission | Spyware Who Came in from the Cold | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
+| Other | Advanced Search Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Mission | Rose Tinting | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Chip&#x27;s Data Mining Adventure (Kill Shame) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Shame | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
@@ -222,7 +223,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Other | Faptrap | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | Denial Subroutine | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | You Can Stop the Music | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Teh Earworm | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Teh Earworm | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Catchy Hook! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Most Requested! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Key Change! | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
@@ -246,13 +247,15 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | ECLIPSE | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
 | Enemy | EOS | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
 | Mission | h4X0rz | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | l33t h4X0rz | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
-| Other | Black Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Red Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Purple Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | 5H4D0W-TP | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Hope | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Self Esteem | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Mission | l33t h4X0rz | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> |
+| Other | Black Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Other | Red Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Other | Purple Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Enemy | 5H4D0W-TP | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Hope | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Self Esteem | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+
+&#42; Additional rolls based on Party Intensity
 
 ### Shock Drop Slaughter Pit
 
