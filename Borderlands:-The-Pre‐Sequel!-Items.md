@@ -133,7 +133,6 @@ Each item is organized by its type, as per the "hint" that would be provided by 
 | Fridgia | <kbd>Base Game</kbd> |
 | Frostfire | <kbd>Base Game</kbd> |
 | Fast Talker | <kbd>Base Game</kbd> |
-| /He4rtf;ull Spl0Dge..r | <kbd>Claptastic Voyage</kbd> |
 | %Cu+ie^_^ki\|\|er | <kbd>Claptastic Voyage</kbd> |
 | Boxxy Gunn | <kbd>Holodome</kbd> |
 
@@ -201,6 +200,7 @@ Each item is organized by its type, as per the "hint" that would be provided by 
 | Vandergraffen | <kbd>Base Game</kbd> |
 | Tannis&#x27; Laser of Enlightenment | <kbd>Claptastic Voyage</kbd> |
 | MINAC&#x27;s Atonement | <kbd>Claptastic Voyage</kbd> |
+| /He4rtf;ull Spl0Dge..r | <kbd>Claptastic Voyage</kbd> |
 
 ### Legendary Lasers
 
