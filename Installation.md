@@ -1,4 +1,4 @@
-1. [Install/update UnrealEngine PythonSDK](https://bl-sdk.github.io/) if you have not already. *Note that your game console must specify `[Python] Version: 0.7.11` or newer.*<br /><img src="https://i.imgur.com/Hxccso7.png" alt="Borderlands Console 0.7.11" />
+1. [Install UnrealEngine PythonSDK v2.5b](https://github.com/bl-sdk/willow2-mod-manager/releases/tag/v2.5b) if you have not already.<br /><img src="https://i.imgur.com/Hxccso7.png" alt="Borderlands Console 0.7.11" />
 
 2. Download `LootRandomizer.zip` for the [latest release of Loot Randomizer](https://github.com/mopioid/Borderlands-Loot-Randomizer/releases).<br /><img src="https://i.imgur.com/ttBIsCT.png" alt="LootRandomizer.zip Download" width="640" />
 
