@@ -20,14 +20,14 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Bewm | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Captain Flynt | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Savage Lee | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Michael Mamaril | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Other | Tip Moxxi | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Claptrap&#x27;s Secret Stash | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Do No Harm | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Rock, Paper, Genocide: Fire Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Rock, Paper, Genocide: Shock Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Rock, Paper, Genocide: Corrosive Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Rock, Paper, Genocide: Slag Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Other | Michael Mamaril | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
+| Other | Tip Moxxi | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
+| Mission | Claptrap&#x27;s Secret Stash | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Do No Harm | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Rock, Paper, Genocide: Fire Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Rock, Paper, Genocide: Shock Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Rock, Paper, Genocide: Corrosive Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Rock, Paper, Genocide: Slag Weapons! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | The Name Game | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Assassinate the Assassins | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Enemy | Assassin Wot | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
@@ -51,7 +51,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Incinerator Clayton | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | In Memoriam | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Boll | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | What&#x27;s In The Box? | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | What&#x27;s In The Box? | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | The Black Queen | <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> <kbd>Rare Enemies</kbd> |
 | Mission | Too Close For Missiles | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Shirtless Man | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
@@ -67,7 +67,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Ralph | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Mick | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Flinter | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Tundra Express Snowman Head | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Tundra Express Snowman Head | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | Ultimate Badass Varkid | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> <kbd>Evolved Enemies</kbd> |
 | Enemy | Vermivorous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> <kbd>Raids</kbd><br /><kbd>Evolved Enemies</kbd> |
 | Mission | Mighty Morphin&#x27; | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -92,13 +92,13 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Bandit Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Bandit Slaughter: Round 4 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Bandit Slaughter: Round 5 | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
-| Mission | Won&#x27;t Get Fooled Again | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Barlo Gutter | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Mission | Claptrap&#x27;s Birthday Bash! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Won&#x27;t Get Fooled Again | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Enemy | Barlo Gutter | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> <kbd>Freebies</kbd> |
+| Mission | Claptrap&#x27;s Birthday Bash! | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Slap-Happy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Old Slappy | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Hidden Journals | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Torture Chairs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Torture Chairs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Arms Dealing | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | Stalker of Stalkers | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Best Mother&#x27;s Day Ever | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -109,11 +109,11 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | The Overlooked: This Is Only a Test | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Clan War: Starting the War | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Clan War: First Place | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Clan War: Reach the Dead Drop | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Clan War: Reach the Dead Drop | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Clan War: End of the Rainbow | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Bagman | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Clan War: Trailer Trashing | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Clan War: Wakey Wakey | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Clan War: Wakey Wakey | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Clan War: Zafords vs. Hodunks (Kill Hodunks) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Tector Hodunk | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Clan War: Zafords vs. Hodunks (Kill Zafords) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -144,11 +144,11 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Animal Rights | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Rakkaholics Anonymous (Turn in Mordecai) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Rakkaholics Anonymous (Turn in Moxxi) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Poetic License | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Daisy | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Mission | Poetic License | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Enemy | Daisy | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> <kbd>Freebies</kbd> |
 | Enemy | Muscles | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
-| Mission | Shoot This Guy in the Face | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Rocko&#x27;s Modern Strife | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Shoot This Guy in the Face | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Rocko&#x27;s Modern Strife | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Defend Slab Tower | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Hyperion Contract #873 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Bane | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -157,11 +157,11 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Mad Dog | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | Breaking the Bank | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Showdown | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Enemy | The Sheriff of Lynchwood | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Deputy Winger | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Animal Rescue: Medicine | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Animal Rescue: Food | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Animal Rescue: Shelter | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | The Sheriff of Lynchwood | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Deputy Winger | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Hell Hath No Fury | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Foreman Jasper/Rusty | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Statuesque | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -169,9 +169,9 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Home Movies | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Written by the Victor | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | BNK-3R | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Bearer of Bad News | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | BFFs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Jim Kepler | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Mission | Bearer of Bad News | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | BFFs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Enemy | Jim Kepler | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> <kbd>Freebies</kbd> |
 | Mission | Demon Hunter | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Dukino&#x27;s Mom | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | Monster Mash (Part 1) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -180,8 +180,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Geary | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Donkey Mong | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | King Mong | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Mission | Kill Yourself (Do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Kill Yourself (Don&#x27;t do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Kill Yourself (Do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Kill Yourself (Don&#x27;t do it) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Customer Service | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
 | Mission | To Grandmother&#x27;s House We Go | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | A Real Boy: Clothes Make the Man | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -206,7 +206,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Get to Know Jack | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Hungry Like the Skag | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Bone Head 2.0 | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Enemy | Saturn | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Saturn | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | The Warrior | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | You. Will. Die. (Seriously.) | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raids</kbd> |
 | Enemy | Terramorphous the Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
@@ -216,7 +216,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
 | Other | Oasis Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
-| Mission | Message in a Bottle (Oasis) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Message in a Bottle (Oasis) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Man&#x27;s Best Friend | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Tinkles | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Burying the Past | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -232,16 +232,16 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Message in a Bottle (Hayter&#x27;s Folly) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | The Big Sleep | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Sandman | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Just Desserts for Desert Deserters | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Just Desserts for Desert Deserters | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Enemy | Benny the Booster | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Deckhand | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Enemy | Toothless Terry | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Toothless Terry | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Message in a Bottle (The Rustyards) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | I Know It When I See It | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | P3RV-E | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Mission | Don&#x27;t Copy That Floppy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | H3RL-E | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Faster Than the Speed of Love | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
+| Mission | Faster Than the Speed of Love | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Catch-A-Ride, and Also Tetanus | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Freedom of Speech | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | DJ Tanner | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -264,7 +264,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | - | - | - | - |
 | Other | Badass Crater Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
 | Other | Torgue Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
-| Other | Torgue Arena Provided Loot | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Torgue Arena Provided Loot | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | Gladiator Goliath | <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Tier 2 Battle: Appetite for Destruction | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Tier 3 Battle: Appetite for Destruction | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
@@ -275,8 +275,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Mother-Lover (Turn in Scooter) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Mother-Lover (Turn in Moxxi) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Hamhock the Ham | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Mission | Tier 2 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
-| Mission | Tier 3 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> |
+| Mission | Tier 2 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Tier 3 Battle: The Death Race | <kbd>100%</kbd> | <kbd>Vehicle Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Number One Fan | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Sully the Stabber | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Walking the Dog | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
@@ -322,7 +322,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Ol&#x27; Pukey | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | Nakayama-rama | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Rakk Dahlia Murder | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Rakkanoth | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Rakkanoth | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Urine, You&#x27;re Out | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Mission | Follow The Glow | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Dribbles | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
@@ -340,9 +340,9 @@ Each location also describes its "Required Settings." For the location to be inc
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
 | Enemy | Mister Boney Pants Guy | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
-| Other | Mimic Chest | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Mimic Chest | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Other | Flamerock Refuge Seraph Vendor | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Special Vendors</kbd> |
-| Mission | Roll Insight | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Roll Insight | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Fake Geek Guy | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Post-Crumpocalyptic | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Enemy | Treant | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
@@ -398,10 +398,10 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Badass Necromancer | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Sorcerer&#x27;s Daughter | <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Handsome Sorcerer | <kbd>33%</kbd> <kbd>33%</kbd> <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Pet Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Feed Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Butt Stallion Fart | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
-| Mission | Find Murderlin&#x27;s Temple | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Pet Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Mission | Feed Butt Stallion | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Other | Butt Stallion Fart | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
+| Mission | Find Murderlin&#x27;s Temple | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Magic Slaughter: Round 1 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Magic Slaughter: Round 2 | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
 | Mission | Magic Slaughter: Round 3 | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
@@ -415,20 +415,20 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | The Magic of Childhood | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Slaughter Missions</kbd> |
 | Mission | Raiders of the Last Boss | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raids</kbd> |
 | Enemy | The Ancient Dragons of Destruction | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
-| Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 
 ### Commander Lilith &amp; the Fight for Sanctuary
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
 | Enemy | Infected Badass Sprout | <kbd>7%</kbd> | <kbd>Mob Farms</kbd> |
-| Other | Dahl Abandon Grave | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Dahl Abandon Grave | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | Loot Nest | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | New Pandora Soldier | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Mission | The Oddest Couple | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Pizza-Addicted Skag | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Mission | Space Cowboy | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Loot Midget (Space Cowboy) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Loot Midget (Space Cowboy) | <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 | Enemy | Sand Worm | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Enemy | Ghost | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Bandit Leader (Nomad) | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Unique Enemies</kbd><br /><kbd>Mission Locations</kbd> |
@@ -446,13 +446,13 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Echoes of the Past | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Sirentology | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | My Brittle Pony | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Butt Stallion with Mysterious Amulet | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Mission | BFFFs | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Lt. Bolson | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Angvar | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Tetra | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Lt. Hoffman | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Chief Executive Overlord | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Chief Executive Overlord | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | A Most Cacophonous Lure | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Raids</kbd> |
 | Enemy | Haderax The Invincible | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
 
@@ -491,7 +491,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Moretus, Tribute of Sawtooth Cauldron | <kbd>67%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Bailly, Tribute of Sawtooth Cauldron | <kbd>67%</kbd> | <kbd>Rare Enemies</kbd> |
 | Enemy | Ravenous Wattle Gobbler | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Mission | Grandma Flexington&#x27;s Story | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
+| Mission | Grandma Flexington&#x27;s Story | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Grandma Flexington&#x27;s Story: Raid Difficulty | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd><br /><kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> <kbd>Raids</kbd> |
 
 ### Headhunter 3: Mercenary Day
@@ -535,7 +535,7 @@ Each location also describes its "Required Settings." For the location to be inc
 
 | **Type** | **Location** | **Rolls** | **Required Settings** |
 | - | - | - | - |
-| Mission | Dr. T and the Vault Hunters | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Dr. T and the Vault Hunters | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | A History of Simulated Violence | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Enemy | Digistruct Assassin Wot | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> | <kbd>Digistruct Enemies</kbd> |
 | Enemy | Digistruct Assassin Oney | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd> | <kbd>Digistruct Enemies</kbd> |
