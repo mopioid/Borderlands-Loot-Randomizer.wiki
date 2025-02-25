@@ -13,7 +13,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Grandson of Flamey | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Enemy | Badass Kraggon | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Very Rare Enemies</kbd> |
 | Enemy | Phonic Kraggon | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
-| Mission | Land Among the Stars | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Land Among the Stars | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | Follow Your Heart | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Enemy | Delivery Confirmationist | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
 | Enemy | Deadlift | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -28,7 +28,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Torgue-o! Torgue-o! (Turn in Janey) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Torgue-o! Torgue-o! (Turn in Lava) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Antagonized Kraggon | <kbd>5%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Isaiah&#x27;s Loot | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Isaiah&#x27;s Loot | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | Oscar | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Wherefore Art Thou? | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Vehicle Missions</kbd> |
 | Enemy | Maureen | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Vehicle Missions</kbd><br /><kbd>Mission Locations</kbd> |
@@ -61,21 +61,21 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Lunestalker Snr | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | Zapped 1.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Zapped 2.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Mission | Zapped 3.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Enemy | Malfunctioning CL4P-TP | <kbd>15%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
+| Mission | Zapped 3.0 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Enemy | Malfunctioning CL4P-TP | <kbd>15%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd><br /><kbd>Freebies</kbd> |
 | Enemy | Swagman (Outlands Canyon) | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Other | Perfect Timing Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Mission | Boomshakalaka | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Dunks Watson | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Space Slam | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Basketball Hoop | <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd><br /><kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
+| Mission | Space Slam | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Other | Basketball Hoop | <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd><br /><kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> <kbd>7%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd><br /><kbd>Freebies</kbd> |
 | Enemy | Tork Dredger | <kbd>33%</kbd> | <kbd>Mob Farms</kbd> |
 | Other | King of the Hill | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | Poop Deck | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Enemy | Bosun | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
 | Mission | The Secret Chamber | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Other | Zarpedon&#x27;s Stash | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
-| Mission | Wiping the Slate | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
+| Mission | Wiping the Slate | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
 | Mission | No Such Thing as a Free Launch | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Enemy | Tony Slows | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
 | Enemy | Cosmo Wishbone | <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Long Missions</kbd> <kbd>Mission Locations</kbd> |
@@ -95,7 +95,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | Home Delivery | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Other | What&#x27;s In The Box? | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | Felicity Rampant | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
-| Other | Moxxi&#x27;s Toy Box | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Moxxi&#x27;s Toy Box | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Mission | Sub-Level 13 | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Enemy | Ghostly Apparition | <kbd>50%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
 | Mission | Sub-Level 13: Part 2 (Turn in Pickle) | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
@@ -158,7 +158,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Mission | These are the Bots | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
 | Mission | The Don | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | Return of Captain Chef | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Enemy | Injured Lost Legion Soldier | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> |
+| Enemy | Injured Lost Legion Soldier | <kbd>15%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Freebies</kbd> |
 | Enemy | Raum-Kampfjet Mark V | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
 | Other | Compression Chamber Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Other | 8-bit Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
@@ -205,7 +205,7 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Insecurity Bot | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Enemy | Virus | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
 | Enemy | Fragmented Bandit | <kbd>3%</kbd> | <kbd>Mob Farms</kbd> |
-| Other | Popup Ad | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> |
+| Other | Popup Ad | <kbd>33%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Enemy | Loot Bug | <kbd>33%</kbd> | <kbd>Rare Enemies</kbd> |
 | Mission | Spyware Who Came in from the Cold | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Very Long Missions</kbd> |
 | Other | Advanced Search Chest | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
@@ -217,8 +217,8 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | Cookie | <kbd>15%</kbd> | <kbd>Short Missions</kbd> <kbd>Mission Locations</kbd> |
 | Mission | 1D-TP | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
 | Mission | 3G0-TP | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | Corrosion of Dignity | <kbd>100%</kbd> | <kbd>Short Missions</kbd> |
-| Other | Motherlessboard Hidden Stash | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
+| Mission | Corrosion of Dignity | <kbd>100%</kbd> | <kbd>Short Missions</kbd> <kbd>Freebies</kbd> |
+| Other | Motherlessboard Hidden Stash | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> <kbd>Freebies</kbd> |
 | Other | Cluster 99002 0V3RL00K Hidden Stash | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Other | Faptrap | <kbd>100%</kbd> | <kbd>Miscellaneous</kbd> |
 | Enemy | Denial Subroutine | <kbd>33%</kbd> | <kbd>Slow Enemies</kbd> |
@@ -247,15 +247,13 @@ Each location also describes its "Required Settings." For the location to be inc
 | Enemy | ECLIPSE | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
 | Enemy | EOS | <kbd>100%</kbd> <kbd>100%</kbd> <kbd>100%</kbd> <kbd>50%</kbd><br /><kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Unique Enemies</kbd> <kbd>Raids</kbd> |
 | Mission | h4X0rz | <kbd>100%</kbd> <kbd>100%</kbd> | <kbd>Long Missions</kbd> |
-| Mission | l33t h4X0rz | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> |
-| Other | Black Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Red Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Other | Purple Mutator Chest | <kbd>100%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
-| Enemy | 5H4D0W-TP | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Hope | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-| Enemy | Self Esteem | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>*</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
-
-&#42; Additional rolls based on Party Intensity
+| Mission | l33t h4X0rz | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> |
+| Other | Black Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Other | Red Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Other | Purple Mutator Chest | <kbd>100%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Mission Locations</kbd> |
+| Enemy | 5H4D0W-TP | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Hope | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
+| Enemy | Self Esteem | <kbd>100%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> <kbd>50%</kbd> | <kbd>Slaughter Missions</kbd> <kbd>Very Rare Enemies</kbd><br /><kbd>Mission Locations</kbd> |
 
 ### Shock Drop Slaughter Pit
 
